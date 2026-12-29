@@ -14,7 +14,7 @@ def health():
 def favicon():
     return send_from_directory(
         app.static_folder,
-        'favicon.ico'
+        'favicon.png'
     )
 
 if __name__ == "__main__":
